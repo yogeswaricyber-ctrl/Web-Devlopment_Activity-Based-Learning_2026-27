@@ -1,0 +1,41 @@
+body {
+  background: #fff4e0;
+  color: #7b3f00;
+  text-align: center;
+  font-family: Arial;
+}
+nav {
+  background: #f8c8dc;
+  padding: 15px;
+}
+h1 {
+  color: #d63384;
+  text-shadow: 2px 2px white;
+}
+.cake {
+  background: white;
+  padding: 15px;
+  margin: 20px auto;
+  width: 220px;
+  border: 3px solid pink;
+  box-shadow: 3px 3px 8px gray;
+}
+.cup cake {
+  background: white;
+  padding: 15px;
+  margin: 20px auto;
+  width: 220px;
+  border: 3px solid pink;
+  box-shadow: 3px 3px 8px gray;
+}
+.cookies{
+  background: white;
+  padding: 15px;
+  margin: 20px auto;
+  width: 220px;
+  border: 3px solid pink;
+  box-shadow: 3px 3px 8px gray;
+}
+img {
+  width: 100%;
+}
